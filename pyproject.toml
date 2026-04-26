@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "target-kort"
+version = "0.1.0"
+description = "`target-kort` is a Singer target for Payfirma KORT customer writes."
+readme = "README.md"
+authors = ["Hotglue <hello@hotglue.io>"]
+license = "Apache-2.0"
+
+[tool.poetry.dependencies]
+python = "<3.12,>=3.8"
+hotglue-singer-sdk = "^1.0.3"
+requests = "^2.31.0"
+hotglue-etl-exceptions = "^0.1.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.8"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+target-kort = "target_kort.target:TargetKort.cli"
